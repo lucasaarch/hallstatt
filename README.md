@@ -1,15 +1,15 @@
-# Hallstatt
+# Hallstatt · Europa de inverno
 
-Site estático para organizar uma viagem de inverno pela Europa: roteiro comparável, guia de cidades, orçamento e controle local de reservas. Os valores são estimativas, não cotações ou compras confirmadas.
+Site estático para planejar a viagem: três versões do roteiro, guia de cidades, orçamento e controle de reservas. Valores estimados, sem pagamentos confirmados.
 
 ## Executar
 
-Abra `dist/index.html` no navegador ou rode `python -m http.server 8080 -d dist`.
+Abra `dist/index.html` ou execute `python -m http.server 8080 -d dist`.
 
-## Dados
+## Estrutura
 
+- `dist/index.html`: interface responsiva.
 - `dist/trip-data.js`: roteiro e modelo de despesas.
-- `dist/index.html`: interface.
-- Exporte/importе o JSON de reservas para manter seus registros; as edições do navegador não são compartilhadas automaticamente.
+- `dist/meme.jpg` e `dist/cover.jpg`: imagens.
 
-**Este repositório é público. Não versione dados pessoais, comprovantes, números de cartão, códigos de reserva ou informações de pagamentos reais.**
+As edições de reservas ficam apenas no navegador e podem ser exportadas/importadas como JSON. Este repositório é público: não versione comprovantes, documentos, códigos de reserva, dados de cartão ou pagamentos identificáveis.
